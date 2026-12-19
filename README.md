@@ -7,12 +7,12 @@
 | What do you want to do? | Start here |
 | --- | --- |
 | 🌐 Explore projects and step-by-step guides | **[PIP Builds website](https://pipbuilds.com/)** |
-| 🧭 Learn the basics of Home Assistant | [What Is Home Assistant?](https://pipbuilds.com/guides/what-is-home-assistant/) |
+| 🧭 Start with Home Assistant | [All nine Smart Home Fundamentals lessons](https://pipbuilds.com/guides/smart-home-fundamentals/) · [Compare equipment](https://pipbuilds.com/guides/smart-home-fundamentals/#buying-guides) |
 | 📚 Read tutorials and product comparisons | [Website guides](https://pipbuilds.com/guides/) · [Tech Guides GitHub](https://github.com/loperkin/tech-guides-and-comparisons) |
 | 🛠️ Find a DIY build | [Project directory](https://pipbuilds.com/projects/) |
 | 🎬 Watch demos and how-to videos | [Purpose in Practice on YouTube](https://www.youtube.com/@PurposeinPracticeCh) |
 
-**Jump straight to the code:** [MultiSensor](https://github.com/loperkin/ESPHome-MultiSensor-presence-light-temp-hum) · [Decora Sensor](https://github.com/loperkin/ESPHome-MultiSensor-Decora) · [Alarmo Keypad](https://github.com/loperkin/another-esphome-alarmo-keypad) · [Smart Vent](https://github.com/loperkin/yet-another-smart-vent-additions) · [3D Printing](https://github.com/loperkin/3D-Printing-Workshop) · [Tech Guides](https://github.com/loperkin/tech-guides-and-comparisons) · [Micro Wake Word (retired)](https://github.com/loperkin/micro-wake-word-model)
+**Jump straight to the code:** [MultiSensor](https://github.com/loperkin/ESPHome-MultiSensor-presence-light-temp-hum) · [Decora Sensor (on hold)](https://github.com/loperkin/ESPHome-MultiSensor-Decora) · [Alarmo Keypad](https://github.com/loperkin/another-esphome-alarmo-keypad) · [Smart Vent](https://github.com/loperkin/yet-another-smart-vent-additions) · [3D Printing](https://github.com/loperkin/3D-Printing-Workshop) · [Tech Guides](https://github.com/loperkin/tech-guides-and-comparisons) · [Micro Wake Word (retired)](https://github.com/loperkin/micro-wake-word-model)
 
 **On this page:** [About](#-about-purpose-in-practice) · [Repository directory](#-repository-directory) · [How I build](#-how-i-build-and-share) · [Open source](#-open-source--attribution)
 
@@ -35,12 +35,14 @@ I don't always start out knowing exactly what I'm doing.
 | Project | What you'll find |
 | --- | --- |
 | 🏠 **[ESPHome MultiSensor](https://github.com/loperkin/ESPHome-MultiSensor-presence-light-temp-hum)** | Room presence via mmWave, ambient light, temperature, and humidity sensing for Home Assistant |
-| 🔌 **[ESPHome MultiSensor Decora](https://github.com/loperkin/ESPHome-MultiSensor-Decora)** | A cleaner wall-mounted take on the sensor, with a custom PCB, Decora-style enclosure, and build files |
+| 🔌 **[ESPHome MultiSensor Decora](https://github.com/loperkin/ESPHome-MultiSensor-Decora)** | **On hold.** Initial tests showed temperature errors. Please wait to build or order until the revised design is verified. |
 | 🔐 **[ESPHome Alarmo Keypad](https://github.com/loperkin/another-esphome-alarmo-keypad)** | Physical 4×4 keypad, OLED status, audible feedback, and Alarmo integration |
 | 🌬️ **[Yet Another Smart Vent — Additions](https://github.com/loperkin/yet-another-smart-vent-additions)** | ESPHome updates, servo control, fail-safe ideas, and printable vent-frame additions |
 | 🖨️ **[3D Printing Workshop](https://github.com/loperkin/3D-Printing-Workshop)** | Functional prints, enclosures, materials, settings, and practical troubleshooting |
 | ⚖️ **[Tech Guides & Comparisons](https://github.com/loperkin/tech-guides-and-comparisons)** | Home Assistant hardware, security, ecosystems, smart lighting, and buying decisions |
 | 🎙️ **[Micro Wake Word — completed/retired](https://github.com/loperkin/micro-wake-word-model)** | Successfully tested Hey Lucy ESPHome wake-word model, preserved as a reference |
+
+Looking for developer tools? The [Geniuslink MCP server](https://github.com/loperkin/geniuslink-mcp-server) has its own setup guide, access requirements and license.
 
 ### A closer look at the builds
 
